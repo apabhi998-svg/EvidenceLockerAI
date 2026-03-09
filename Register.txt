@@ -1,0 +1,13 @@
+Register
+↓
+Login (Email / Mobile)
+↓
+OTP Verify
+↓
+Dashboard
+↓
+Upload Evidence
+↓
+AI Detection
+↓
+Blockchain Lock
